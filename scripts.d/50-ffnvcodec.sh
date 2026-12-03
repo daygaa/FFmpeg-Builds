@@ -26,7 +26,7 @@ ffbuild_dockerdl() {
 ffbuild_dockerbuild() {
     if (( $FFVER < 800 )); then
         cd ffnvcodec3
-    elif (( $FFVER <= 801 )); then
+    elif (( $FFVER <= 901 )); then  # MyBoard (IMP-81, Q150 A) : en-têtes NVIDIA 13.0 aussi pour la 9.x (pilotes plus anciens)
         cd ffnvcodec2
     else
         cd ffnvcodec
