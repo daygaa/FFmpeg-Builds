@@ -139,7 +139,7 @@ jobs:
           password: ${{ github.token }}
       - name: Merge images
         id: merge
-        uses: ./.github/actions/merge-images
+        uses: ./.github/actions/merge-images-myboard
         with:
           stage: base
       - name: Package Names
@@ -235,7 +235,7 @@ jobs:
           password: ${{ github.token }}
       - name: Merge images
         id: merge
-        uses: ./.github/actions/merge-images
+        uses: ./.github/actions/merge-images-myboard
         with:
           stage: targetbase
       - name: Package Names
@@ -341,7 +341,7 @@ jobs:
           password: ${{ github.token }}
       - name: Merge images
         id: merge
-        uses: ./.github/actions/merge-images
+        uses: ./.github/actions/merge-images-myboard
         with:
           stage: variant
       - name: Package Names
